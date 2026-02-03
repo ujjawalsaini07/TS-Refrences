@@ -1,0 +1,7 @@
+1. intall as a dev dependensy npm i -d typescript
+2. npx tsc --init    initialize the typescript project create ts.config file  you can define your src and output dirt in this file 
+3. npx tsc    compiles and keep the project in dist  folder defined in ts.config file 
+4. now you can run as you like node ./dist/file_name.js or 
+5. use directly with node ./file_name.ts -- works fine for simple type checking not recommended for big projects 
+6. use npx tsx ./file_name.ts for run and npx tsc ./file_name.ts for compiling and node ./file_name.js for run 
+7. use npx tsx ./file_name.ts for direct one step compilation and run 
